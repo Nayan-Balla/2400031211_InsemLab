@@ -1,0 +1,46 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+body{
+  background-color: #939ebd;
+}
+
+.product-box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.product-box:hover {
+  transform: scale(1.05);
+}
+
+.product-box h2 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.product-box p {
+  margin: 5px 0;
+}
+
+
+/* classic css for my buttons */
+button {
+  background-color: #242c44; /* Green */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
